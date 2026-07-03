@@ -1,0 +1,694 @@
+/* ==============================
+   HOME PAGE STYLES (SCOPED)
+   ============================== */
+
+.home-page * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.home-page {
+  font-family: "IM FELL Double PICA SC", serif;
+  background-color: #ccf7f4;
+  color: #1a1a1a;
+}
+
+/* ---------------- NAVBAR ---------------- */
+.home-page nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #ccf7f4;
+  padding: 15px 50px;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.home-page .logo {
+  font-weight: 700;
+  font-size: 24px;
+}
+
+.home-page .nav-links {
+  display: flex;
+  gap: 30px;
+}
+
+.home-page .nav-links a {
+  text-decoration: none;
+  color: #000;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.home-page .nav-links a:hover {
+  color: #4caf50;
+}
+
+.home-page .nav-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.home-page .cart-icon {
+  background: none;
+  border: none;
+  font-size: 24px;
+  color: #51e390;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.home-page .cart-icon:hover {
+  color: #4caf50;
+}
+
+.home-page .login-btn {
+  background-color: #ccf7f4;
+  color: #000;
+  border: 1px solid #4caf50;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.home-page .login-btn:hover {
+  background-color: #4caf50;
+  color: white;
+}
+
+/* ---------------- HERO SECTION ---------------- */
+.home-page .hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 60px 150px;
+  flex-wrap: wrap;
+}
+
+.home-page .hero-text {
+  flex: 1;
+}
+
+.home-page .hero-text h1 {
+  font-size: 28px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.home-page .hero-text button {
+  background-color: #82f993;
+  border: none;
+  padding: 10px 18px;
+  margin-top: 15px;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.home-page .hero-text button:hover {
+  background-color: #4caf50;
+  color: white;
+}
+
+.home-page .hero-image {
+  flex: 1;
+  display: flex;
+  justify-content: right;
+}
+
+.home-page .hero-image img {
+  border-radius: 16px;
+  width: 300px;
+  height: 200px;
+  object-fit: cover;
+}
+
+/* ---------------- SHOP BY CATEGORY ---------------- */
+.home-page .category-section {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.home-page .category-section h2 {
+  font-size: 26px;
+  font-weight: 700;
+  margin-bottom: 25px;
+}
+
+.home-page .categories {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+  padding: 0 80px;
+}
+
+/* Push only Cleaning and Health & Beauty lower */
+.home-page .categories:nth-of-type(2) {
+  margin-top: 40px;
+}
+
+.home-page .category-card {
+  background-color: #305f4b;
+  border-radius: 18px;
+  overflow: hidden;
+  color: white;
+  transition: 0.3s;
+  width: 220px;
+}
+
+.home-page .category-card:hover {
+  transform: scale(1.03);
+}
+
+.home-page .category-card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+}
+
+.home-page .category-card p {
+  font-size: 18px;
+  font-weight: 600;
+  padding: 10px;
+}
+
+/* ---------------- OFFER SECTION ---------------- */
+.home-page .offer-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  background-color: #b7e7d4;
+  padding: 40px 20px;
+  flex-wrap: wrap;
+}
+
+.home-page .offer-section img {
+  width: 200px;
+  height: auto;
+}
+
+.home-page .offer-details {
+  max-width: 400px;
+  text-align: left;
+}
+
+.home-page .offer-details h2 {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.home-page .offer-details p {
+  margin-bottom: 15px;
+  font-size: 14px;
+}
+
+.home-page .timer {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+
+.home-page .timer div {
+  text-align: center;
+}
+
+.home-page .timer h3 {
+  font-size: 20px;
+  margin-bottom: 3px;
+}
+
+.home-page .offer-details button {
+  background-color: #305f4b;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.home-page .offer-details button:hover {
+  background-color: #4caf50;
+}
+
+/* ---------------- FOOTER ---------------- */
+.home-page footer {
+  background-color: #305f4b;
+  color: white;
+  padding: 40px 80px;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.home-page footer h3 {
+  margin-bottom: 10px;
+}
+
+.home-page footer p,
+.home-page footer a {
+  color: #c7e7ce;
+  font-size: 14px;
+  text-decoration: none;
+}
+
+.home-page footer a:hover {
+  color: #fff;
+}
+
+.home-page footer div {
+  margin-bottom: 20px;
+}
+
+/* ---------------- RESPONSIVE ---------------- */
+@media (max-width: 768px) {
+  .home-page .hero {
+    flex-direction: column;
+    text-align: center;
+    padding: 40px 20px;
+  }
+
+  .home-page footer {
+    flex-direction: column;
+    padding: 30px;
+  }
+}
+
+/* ---------------- NAV SEARCH + DROPDOWN ---------------- */
+.nav-search {
+  position: relative;
+}
+
+.nav-search input {
+  padding: 8px 12px;
+  border-radius: 20px;
+  border: 1px solid #ccc;
+  width: 250px;
+}
+
+.search-results {
+  position: absolute;
+  background: white;
+  border: 1px solid #ccc;
+  width: 250px;
+  max-height: 250px;
+  overflow-y: auto;
+  top: 40px;
+  left: 0;
+  z-index: 9999;
+}
+
+.search-result-item {
+  display: flex;
+  align-items: center;
+  padding: 8px;
+  cursor: pointer;
+  gap: 10px;
+}
+
+.search-result-item img {
+  width: 40px;
+  height: 40px;
+  object-fit: cover;
+}
+
+.search-result-item:hover {
+  background: #f2f2f2;
+}
+
+/* ---------------- AUTH BUTTONS ---------------- */
+.logout-btn {
+  background: linear-gradient(135deg, #ff4d4d, #ff1a1a);
+  border: none;
+  padding: 8px 18px;
+  font-size: 14px;
+  border-radius: 25px;
+  color: white;
+  cursor: pointer;
+  transition: 0.25s ease;
+  font-weight: 600;
+  box-shadow: 0px 3px 12px rgba(255, 0, 0, 0.25);
+}
+
+.logout-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0px 6px 18px rgba(255, 0, 0, 0.35);
+}
+
+.logout-btn:active {
+  transform: scale(0.95);
+}
+
+.login-btn {
+  background: #4caf50;
+  border: none;
+  padding: 8px 18px;
+  font-size: 14px;
+  border-radius: 25px;
+  color: white;
+  cursor: pointer;
+  transition: 0.25s ease;
+  font-weight: 600;
+}
+
+.login-btn:hover {
+  background: #43a047;
+  transform: translateY(-2px);
+}
+
+/* ---------------------------------------
+   WISHLIST ICON (NAVBAR HEART)
+---------------------------------------- */
+.wishlist-icon {
+  background: none;
+  border: none;
+  font-size: 106px;
+  cursor: pointer;
+  padding: 6px;
+  border-radius: 50%;
+  position: relative;
+  color: #000;
+  transition: color 0.25s ease;
+}
+
+.wishlist-icon::before {
+  content: "♡";
+  color: #000;
+  transition: 0.25s ease;
+}
+
+.wishlist-icon:hover::before {
+  content: "♥";
+  color: red;
+}
+
+.wishlist-active::before {
+  content: "♥" !important;
+  color: red !important;
+}
+
+/* PROFILE ICON */
+.profile-icon {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 22px;
+  color: rgba(0, 0, 0, 0.65);
+  transition: 0.25s ease;
+  padding: 4px;
+}
+
+.profile-icon:hover {
+  color: #000;
+}
+
+.profile-wrapper {
+  position: relative;
+}
+
+/* DROPDOWN */
+.profile-dropdown {
+  position: absolute;
+  top: 35px;
+  right: 0;
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  width: 160px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.15);
+  z-index: 10;
+  padding: 8px 0;
+  animation: fadeIn 0.15s ease;
+}
+
+.profile-dropdown p {
+  padding: 10px 15px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.profile-dropdown p:hover {
+  background: #f5f5f5;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ======================================================
+   PREMIUM MODERN CAROUSEL
+====================================================== */
+
+.carousel-container {
+  position: relative;
+  width: 420px;
+  height: 260px;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 6px 22px rgba(0, 0, 0, 0.15);
+  background: #d5f1e5;
+}
+
+.carousel-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 25px;
+  margin: 100px;
+  margin-top: 60px;
+}
+
+.carousel-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  backdrop-filter: blur(10px);
+  background: rgba(255,255,255,0.35);
+  font-size: 22px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+}
+
+.carousel-arrow.left { left: 10px; }
+.carousel-arrow.right { right: 10px; }
+
+.carousel-dots {
+  position: absolute;
+  bottom: 12px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.55);
+}
+
+.dot.active {
+  width: 22px;
+  border-radius: 50px;
+  background: #4caf50;
+}
+
+/* ===================== FIND STORES SECTION ===================== */
+
+.home-page .find-stores {
+  margin-top: 60px;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.home-page .find-stores h2 {
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+/* Location Search Bar */
+.home-page .location-search-bar {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}
+
+.home-page .location-search-bar input {
+  width: 60%;
+  padding: 12px 16px;
+  border-radius: 12px;
+  border: 1px solid #bbb;
+  font-size: 16px;
+}
+
+.home-page .location-search-bar button {
+  padding: 12px 22px;
+  background: #5c7cfa;
+  border-radius: 12px;
+  color: white;
+}
+
+/* Distance Slider */
+.home-page .distance-slider {
+  width: 60%;
+  margin: 20px auto;
+}
+
+.home-page .distance-slider input {
+  width: 100%;
+  accent-color: #4caf50;
+}
+
+.home-page .map-box {
+  width: 90%;
+  max-width: 900px;
+  margin: auto;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+}
+
+.home-page .no-stores-hint {
+  text-align: center;
+  margin-top: 12px;
+  color: #666;
+}
+
+/* ======================================================
+   MODULE 5 — NEW PAGE STYLES (ADDED FROM FILE 1)
+====================================================== */
+
+.module-container {
+  font-family: "IM FELL Double PICA SC", serif;
+  padding: 40px 60px;
+  background-color: #ccf7f4;
+  min-height: 100vh;
+  color: #1a1a1a;
+}
+
+.module-title {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+.module-card {
+  background: #b7e7d4;
+  padding: 20px;
+  border-radius: 18px;
+  margin-bottom: 20px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.08);
+}
+
+.module-btn {
+  background-color: #305f4b;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.module-btn:hover {
+  background-color: #4caf50;
+}
+
+.module-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.module-table th,
+.module-table td {
+  padding: 12px;
+  border-bottom: 1px solid #a1d5c4;
+}
+
+.module-table th {
+  background-color: #305f4b;
+  color: white;
+}
+
+.module-table tr:hover {
+  background-color: #d3f3e5;
+}
+
+/* Tracking Timeline */
+.timeline {
+  border-left: 3px solid #305f4b;
+  padding-left: 20px;
+}
+.timeline-item {
+  margin-bottom: 20px;
+}
+.timeline-item::before {
+  content: "";
+  position: absolute;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background-color: #305f4b;
+  left: -11px;
+  top: 5px;
+}
+
+.timeline-status {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.timeline-time {
+  color: #333;
+  font-size: 12px;
+}
+
+/* Feedback Section */
+.feedback-card {
+  background-color: #b7e7d4;
+  padding: 15px;
+  border-radius: 12px;
+  margin-bottom: 15px;
+}
+
+.feedback-stars {
+  font-size: 22px;
+  color: gold;
+}
+
+.feedback-input,
+.feedback-textarea {
+  width: 100%;
+  padding: 10px;
+  border-radius: 12px;
+  border: 1px solid #8fd8c6;
+  margin-bottom: 10px;
+}
+
+.feedback-submit {
+  background-color: #82f993;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.feedback-submit:hover {
+  background-color: #4caf50;
+  color: white;
+}

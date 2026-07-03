@@ -1,0 +1,63 @@
+.order-success-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 80vh;
+  padding: 20px;
+  background: #f5f7fa;
+}
+
+.success-card {
+  background: white;
+  padding: 40px 50px;
+  border-radius: 16px;
+  text-align: center;
+  box-shadow: 0px 8px 25px rgba(0, 0, 0, 0.08);
+  width: 100%;
+  max-width: 450px;
+}
+
+.success-icon {
+  font-size: 60px;
+  color: #22c55e;
+  margin-bottom: 15px;
+}
+
+.success-card h1 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.success-card p {
+  font-size: 16px;
+  opacity: 0.75;
+  margin-bottom: 30px;
+}
+
+.success-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.success-btn {
+  background: #2563eb;
+  color: white;
+  padding: 12px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.success-btn.secondary {
+  background: #6b7280;
+}
+
+.success-btn.highlight {
+  background: #f59e0b;
+}
+
+.success-btn:hover {
+  opacity: 0.9;
+}

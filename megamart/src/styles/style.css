@@ -1,0 +1,729 @@
+
+
+/* =============================
+   Shared CSS for Product Pages Only
+   Applies to: Dairy, Fresh, Snacks, Home & Cleaning, Essentials
+   Wrapper class: .product-page
+   ============================= */
+
+.product-page {
+  margin: 0;
+  background-color: #c4dfc5;
+  font-family: "Poppins", sans-serif;
+  min-height: 100vh;
+}
+
+/* Header */
+.product-page header {
+  background-color: #243e32;
+  color: white;
+  text-align: center;
+  padding: 30px 0;
+}
+
+.product-page header h1 {
+  margin: 0;
+  font-size: 3rem;
+  letter-spacing: 3px;
+}
+
+/* Product Grid Layout */
+.product-page .product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 2rem;
+  padding: 2rem;
+  justify-items: center;
+}
+
+/* Product Card */
+.product-page .product-card {
+  background-color: #2f5d47;
+  color: #fff;
+  border-radius: 20px;
+  width: 100%;
+  max-width: 220px;
+  text-align: center;
+  padding-bottom: 1rem;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.product-page .product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Image Style */
+.product-page .product-card img {
+  width: 100%;
+  height: 150px;
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+  object-fit: cover;
+}
+
+/* Text */
+.product-page .product-card h2 {
+  font-size: 1.1rem;
+  margin: 10px 0 5px;
+}
+
+.product-page .product-card p {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+/* Quantity Buttons */
+.product-page .quantity {
+  background-color: #d9d9d9;
+  border-radius: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  color: black;
+  font-weight: bold;
+  font-size: 1.3rem;
+  padding: 5px 15px;
+  width: fit-content;
+  margin: 10px auto 0;
+}
+
+.product-page .quantity button {
+  background: none;
+  border: none;
+  font-size: 1.4rem;
+  cursor: pointer;
+}
+
+.product-page .quantity button:hover {
+  opacity: 0.7;
+}
+
+/* Go To Cart Button */
+.product-page .go-to-cart-container {
+  display: flex;
+  justify-content: center;
+  margin: 30px 0 50px;
+}
+
+.product-page .go-to-cart-btn {
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  padding: 14px 40px;
+  border-radius: 10px;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.product-page .go-to-cart-btn:hover {
+  background-color: #45a049;
+  transform: scale(1.05);
+}
+
+/* ✅ Dims out-of-stock products BUT keeps them clickable */
+.product-card.out-of-stock {
+  opacity: 0.5;
+  position: relative;
+}
+
+/* ✅ "Out of Stock" overlay label */
+.out-of-stock-label {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  background-color: red;
+  color: white;
+  font-weight: bold;
+  font-size: 0.9rem;
+  padding: 4px 8px;
+  border-radius: 5px;
+}
+
+/* ✅ Disable button style */
+.quantity button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Wishlist heart on product cards */
+.product-card {
+  position: relative;
+}
+
+.wishlist-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 32px;
+  height: 32px;
+  border-radius: 999px;
+  border: none;
+  background: rgba(255, 255, 255, 0.95);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 18px;
+  color: #ff0000; /* gray */
+  transition: transform 0.15s ease, box-shadow 0.15s ease, color 0.15s ease,
+    background 0.15s ease, border-color 0.15s ease;
+}
+
+.wishlist-btn:hover {
+  transform: translateY(-1px) scale(1.03);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+}
+
+/* ❤ Active (selected) state */
+.wishlist-btn.active {
+  color: #e11d48; /* rose-600 */
+  background: #ffe4ea;
+  border: 1px solid #e11d48;
+}
+
+/* Rating stars */
+.rating-row {
+  display: flex;
+  gap: 2px;
+  margin-top: 4px;
+}
+
+.rating-row .star {
+  font-size: 14px;
+  color: #facc15; /* amber-400 */
+}
+
+.rating-row .star.empty {
+  color: #e5e7eb; /* gray-200 */
+}
+
+/* Navbar wishlist icon */
+.wishlist-icon {
+  margin-left: 10px;
+  margin-right: 4px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-size: 18px;
+  line-height: 1;
+  color: #ef4444;
+  transition: transform 0.15s ease;
+}
+
+.wishlist-icon:hover {
+  transform: scale(1.1);
+}
+
+/* =================================================
+   PRODUCT DETAIL PAGE
+   ================================================= */
+
+.product-detail-page {
+  max-width: 1100px;
+  margin: 30px auto 60px;
+  padding: 0 20px;
+  font-family: "Poppins", system-ui, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", sans-serif;
+}
+
+/* Breadcrumb */
+.product-detail-breadcrumb {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 16px;
+}
+
+.product-detail-breadcrumb span {
+  cursor: default;
+}
+
+.product-detail-breadcrumb span:not(.current) {
+  cursor: pointer;
+}
+
+.product-detail-breadcrumb span:not(.current):hover {
+  text-decoration: underline;
+}
+
+.product-detail-breadcrumb .current {
+  font-weight: 600;
+}
+
+/* Main layout */
+.product-detail-main {
+  display: flex;
+  gap: 32px;
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+
+/* Image box */
+.product-detail-image-box {
+  flex: 1 1 320px;
+  max-width: 420px;
+  min-width: 260px;
+  background: #e8fff3;
+  border-radius: 18px;
+  padding: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.product-detail-image-box img {
+  width: 100%;
+  height: 100%;
+  max-height: 380px;
+  border-radius: 14px;
+  object-fit: cover;
+}
+
+/* Info column */
+.product-detail-info {
+  flex: 1 1 320px;
+  min-width: 280px;
+}
+
+.product-detail-info h1 {
+  font-size: 24px;
+  margin-bottom: 8px;
+}
+
+/* Rating row */
+.product-detail-rating-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 6px 0 14px;
+}
+
+.rating-row.rating-lg .star {
+  font-size: 20px;
+}
+.rating-row.rating-sm .star {
+  font-size: 14px;
+}
+
+.star {
+  color: #ffd700; /* yellow */
+}
+
+.star.empty {
+  color: #ddd;
+}
+
+.rating-count {
+  font-size: 13px;
+  color: #555;
+}
+
+/* Price block */
+.product-detail-price-block {
+  margin: 10px 0 14px;
+}
+
+.price-row {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+}
+
+.price-row .current-price {
+  font-size: 24px;
+  font-weight: 700;
+  color: #1a5d3b;
+}
+
+.price-row .mrp {
+  font-size: 15px;
+  text-decoration: line-through;
+  color: #777;
+}
+
+.price-row .discount {
+  font-size: 14px;
+  color: #e53935;
+  font-weight: 600;
+}
+
+.tax-text {
+  font-size: 12px;
+  color: #666;
+}
+
+/* Stock */
+.product-detail-stock {
+  margin-bottom: 14px;
+}
+
+.product-detail-stock .in-stock {
+  color: #2e7d32;
+  font-weight: 600;
+}
+
+.product-detail-stock .out-stock {
+  color: #d32f2f;
+  font-weight: 600;
+}
+
+/* About section */
+.product-detail-about h3 {
+  font-size: 16px;
+  margin-bottom: 4px;
+}
+
+.product-detail-about p {
+  font-size: 14px;
+  color: #444;
+}
+
+/* Cart controls */
+.product-detail-cart {
+  margin-top: 18px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.qty-control {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 999px;
+  border: 1px solid #ccc;
+  overflow: hidden;
+}
+
+.qty-control button {
+  background: #f7f7f7;
+  border: none;
+  width: 32px;
+  height: 32px;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+.qty-control span {
+  padding: 0 12px;
+  font-size: 15px;
+}
+
+.qty-control button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.primary-add-btn {
+  background: #4caf50;
+  border: none;
+  padding: 9px 18px;
+  border-radius: 999px;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+.primary-add-btn:hover:not(:disabled) {
+  background: #43a047;
+  transform: translateY(-1px);
+}
+
+.primary-add-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.secondary-btn {
+  background: #f1f1f1;
+  border: 1px solid #ccc;
+  padding: 10px 20px;
+  border-radius: 8px;
+  color: #333;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.25s ease;
+  margin-left: 10px !important; /* Push slightly to the right */
+}
+
+.secondary-btn:hover {
+  background: #e6e6e6;
+}
+
+/* FEEDBACK SECTION */
+.product-detail-feedback {
+  margin-top: 40px;
+}
+
+.product-detail-feedback h2 {
+  font-size: 20px;
+  margin-bottom: 12px;
+}
+
+.feedback-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 14px;
+  margin-bottom: 20px;
+}
+
+.feedback-card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 12px 14px;
+  border: 1px solid #e1e1e1;
+}
+
+.feedback-card h4 {
+  margin-top: 6px;
+  font-size: 14px;
+  margin-bottom: 4px;
+}
+
+.feedback-card p {
+  font-size: 13px;
+  color: #444;
+}
+
+.feedback-date {
+  font-size: 11px;
+  color: #888;
+}
+
+/* Feedback form */
+.feedback-form-wrapper {
+  background: #f8fffb;
+  border-radius: 12px;
+  padding: 14px 16px;
+  border: 1px solid #d0f1df;
+}
+
+.feedback-form-wrapper h3 {
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+
+.feedback-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.feedback-form .form-row {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.feedback-form label {
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.feedback-form input,
+.feedback-form textarea,
+.feedback-form select {
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  padding: 6px 8px;
+  font-size: 13px;
+  font-family: inherit;
+}
+
+.feedback-form button {
+  align-self: flex-start;
+  margin-top: 4px;
+  background: #4caf50;
+  border: none;
+  padding: 7px 16px;
+  border-radius: 999px;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .product-detail-main {
+    flex-direction: column;
+  }
+
+  .product-detail-image-box {
+    max-width: 100%;
+  }
+}
+
+/* Wholesale button styled like Add to Cart but orange */
+.wholesale-btn {
+  margin-top: 12px;
+  background: #ff8800;
+  color: white;
+  padding: 12px 22px;
+  border: none;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.25s ease;
+  width: fit-content;
+}
+
+.wholesale-btn:hover {
+  background: #ff9800;
+}
+
+/* ================================
+   NO RESULTS FOUND BOX
+   ================================ */
+
+.no-results-box {
+  width: 100%;
+  max-width: 600px;
+  margin: 30px auto;
+  padding: 30px 20px;
+  background: #ffffff;
+  border-radius: 16px;
+  border: 2px solid #2f5d47;
+  text-align: center;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.no-results-box h2 {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #2f5d47;
+  margin-bottom: 10px;
+}
+
+.no-results-box p {
+  font-size: 1rem;
+  color: #444;
+  margin-bottom: 16px;
+}
+
+.no-results-box button {
+  padding: 10px 20px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  background: #2f5d47;
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.no-results-box button:hover {
+  background: #244b39;
+}
+
+/* ==========================================================
+   SMART FILTER BAR (Used on: Dairy, Fresh, Snacks, Essentials,
+   Cleaning, Health & Beauty)
+   ========================================================== */
+
+.filters-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  padding: 14px 20px;
+  margin: 20px auto;
+  max-width: 1150px;
+  background: #e8fff3;
+  border-radius: 16px;
+  box-shadow: 0px 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+/* Each filter element */
+.filter-item {
+  display: flex;
+  flex-direction: column;
+  min-width: 140px;
+  flex: 1 1 150px;
+}
+
+.filter-item label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #1a3f2b;
+  margin-bottom: 5px;
+}
+
+/* Inputs */
+.filter-item input[type="number"],
+.filter-item select {
+  padding: 8px 10px;
+  border: 1px solid #b7d5c2;
+  border-radius: 10px;
+  font-size: 0.9rem;
+  background: #ffffff;
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+.filter-item input[type="number"]:focus,
+.filter-item select:focus {
+  border-color: #2f5d47;
+  box-shadow: 0px 0px 0px 3px rgba(47, 93, 71, 0.25);
+}
+
+/* Checkbox filter */
+.checkbox-filter {
+  flex-direction: row;
+  align-items: center;
+  gap: 8px;
+}
+
+.checkbox-filter label {
+  margin-bottom: 0;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+/* Reset Filters Button */
+.reset-filters-btn {
+  padding: 10px 16px;
+  background: #ffffff;
+  border: 2px solid #2f5d47;
+  color: #2f5d47;
+  font-weight: 600;
+  font-size: 0.9rem;
+  border-radius: 12px;
+  cursor: pointer;
+  margin-top: 22px;
+  transition: all 0.2s ease;
+}
+
+.reset-filters-btn:hover {
+  background: #2f5d47;
+  color: #ffffff;
+}
+
+/* ==========================================================
+   RESPONSIVE — Filters stack on small screens
+   ========================================================== */
+@media (max-width: 768px) {
+  .filters-bar {
+    padding: 12px 14px;
+    gap: 12px;
+  }
+
+  .filter-item {
+    min-width: 100%;
+  }
+
+  .reset-filters-btn {
+    width: 100%;
+    margin-top: 5px;
+    text-align: center;
+  }
+}

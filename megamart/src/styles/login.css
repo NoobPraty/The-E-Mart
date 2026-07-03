@@ -1,0 +1,142 @@
+/* PAGE WRAPPER */
+.login-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #8effdb;
+  font-family: Arial, sans-serif;
+}
+
+/* LOGIN BOX */
+.login-container {
+  background-color: rgba(255, 255, 255, 0.95);
+  padding: 40px;
+  border-radius: 15px;
+  width: 350px;
+  text-align: center;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+}
+
+/* TITLE */
+.login-container h1 {
+  font-size: 26px;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* INPUT FIELDS */
+.login-container input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+/* DEFAULT (LOGIN) BUTTON — GREEN */
+.login-container button {
+  width: 100%;
+  padding: 12px;
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  margin-top: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.login-container button:hover {
+  background-color: #45a049;
+}
+
+/* OTP BUTTON — ORANGE */
+.login-container .otp-btn {
+  background-color: #ff9800 !important;
+}
+
+.login-container .otp-btn:hover {
+  background-color: #e68a00 !important;
+}
+
+/* SOCIAL LOGIN SECTION */
+.social-login {
+  margin-top: 20px;
+}
+
+.social-login p {
+  color: #555;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+/* SOCIAL ICON WRAPPER */
+.social-icons {
+  display: flex;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+/* GOOGLE BUTTON (WHITE CIRCLE) */
+.social-icons button.google-btn {
+  background: white !important;
+  border: none;
+  padding: 10px;
+  border-radius: 50%;
+  cursor: pointer;
+  box-shadow: 0px 2px 5px rgba(0,0,0,0.15);
+  transition: 0.2s;
+}
+
+.social-icons button.google-btn:hover {
+  transform: scale(1.1);
+}
+
+/* GOOGLE ICON SIZE */
+.social-icons button.google-btn img {
+  width: 22px;
+  height: 22px;
+}
+
+/* SIGNUP TEXT */
+.login-container .signup {
+  margin-top: 20px;
+  font-size: 14px;
+  color: #555;
+}
+
+.login-container a {
+  color: #4caf50;
+  text-decoration: none;
+}
+
+.login-container a:hover {
+  text-decoration: underline;
+}
+
+.google-icon {
+  width: 24px;
+  height: 24px;
+  cursor: pointer;
+  display: block;
+  margin: 0 auto;
+  border-radius: 50%;
+  transition: transform 0.2s ease;
+}
+
+.google-icon:hover {
+  transform: scale(1.1);
+}
+
+/* Prevent huge scaling from parent container */
+.social-icons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 10px;
+}
+
+
